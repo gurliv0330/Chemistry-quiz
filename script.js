@@ -86,6 +86,7 @@ function handleChoiceClick(selectedIndex, button) {
 
 nextButton.addEventListener("click", () => {
     questionIndex += 1;
+    scoreDisplay.textContent = `Score: ${score}`;
 
     if (questionIndex < chemistryQuestions.length) {
         loadQuestion();

@@ -20,13 +20,17 @@
 
         </section>
 
-        <!-- the actual quiz-->
-         <section id="quiz-screen" class="screen hidden">
-            <div class="top-bar">
-                <span id="status" class="pill score-pill"> Score: 0</span>
-
-            </div>
-         </section>
+ <!-- the actual quiz-->
+<section id="quiz-screen" class="screen hidden">
+  <div class="top-bar">
+    <span id="status" class="pill">Question 1</span>
+    <span id="score-display" class="pill score-pill">Score: 0</span>
+  </div>
+  <h2 id="question-text">Loading question...</h2>
+  <div id="choices" class="choices"></div>
+  <p id="feedback" class="feedback"></p>
+  <button id="next-btn" class="primary-btn" type="button" disabled>Next Question</button>
+</section>
     </main>
 
     <script src="script.js"> </script>
