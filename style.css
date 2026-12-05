@@ -99,7 +99,7 @@ h2 {
     padding: 12px 20px;
     font-size: 1.05rem;
     font-weight: bold;
-    border: 2px dashed #0a0227;
+    border: 2px dashed #0d0227;
     border-radius: 4px;
     background-color: hsl(261, 69%, 55%);
     color: #0e0d0d;
@@ -110,5 +110,55 @@ h2 {
 .primary-btn:hover {
     background-color: #9c5dee;
     transform: translateY(-1px);
+    
+}
+
+.choices {
+    display: grid;
+    gap: 14px;
+    margin: 18px 0;
+
+}
+
+.choices-btn {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 1.05rem;
+    font-weight: bold;
+    border: 2px dashed #1d084d;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border-radius: 24px;
+    background-color: #9a44cc;
+    color: #292631;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    text-align: left;
+}
+
+.choices-btn:hover {
+    background-color: #b35de6;
+    transform: translateY(-2px);
+    
+}
+
+.choices-btn:disabled {
+    background-color: #b35de6;
+    color: #292631;
+    cursor: not-allowed;
+    opacity: 0.7;
+    
+}
+
+.choices-btn.correct {
+    background-color: #5ceba0;
+    color: #1c1a1d;
+    border: 2px solid #1c1a1d;
+    
+}   
+
+.choices-btn.wrong {
+    background-color: #eb5c5c;
+    color: #1c1a1d;
+    border: 2px solid #1c1a1d;
     
 }
