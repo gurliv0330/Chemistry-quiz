@@ -25,6 +25,8 @@ const chemistryQuestions = [
 
 let questionIndex = 0;
 let score = 0;
+let wrongCount = 0;
+
 
 const startScreen = document.getElementById("start-screen");
 const quizScreen = document.getElementById("quiz-screen");
@@ -78,15 +80,21 @@ function handleChoiceClick(selectedIndex, button) {
         button.classList.add("correct");
         noteDisplay.textContent = `Correct! ${currentQuestion.explanation}`;
     } else {
-        button.classList.add("incorrect");
+        wrongCount += 1;
+        // Highlight the wrong choice the user clicked
+        button.classList.add("wrong");
+        // Highlight the actual right choice so they see the answer
+        allButtons[currentQuestion.correctIndex].classList.add("correct");
         noteDisplay.textContent = `Incorrect. ${currentQuestion.explanation}`;
     }
+
+    scoreDisplay.textContent = `Right: ${score} | Wrong: ${wrongCount}`;
     nextButton.disabled = false;
 }
 
 nextButton.addEventListener("click", () => {
     questionIndex += 1;
-    scoreDisplay.textContent = `Score: ${score}`;
+    scoreDisplay.textContent = `Right: ${score} | Wrong: ${wrongCount}`;
 
     if (questionIndex < chemistryQuestions.length) {
         loadQuestion();
@@ -94,7 +102,8 @@ nextButton.addEventListener("click", () => {
         questionCounter.textContent = "Quiz Completed!";
         questionHeading.textContent = `Your final score is ${score} out of ${chemistryQuestions.length}.`;
         choiceContainer.innerHTML = "";
-        nextButton.disabled = true;
+        noteDisplay.textContent = "";
+        nextButton.disabled = false;
         nextButton.textContent = "Restart Quiz";    
         nextButton.onclick = () => location.reload();
 
