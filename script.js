@@ -361,8 +361,179 @@ const chemistryQuestions = [
 
     //43
     {
-      prompt: What   
-    }
+      prompt: "What is the product formed when methane burns in the presence of oxygen?",
+      choices: ["Carbon dioxide and water", "Carbon monoxide and water", "Methanol and water", "Carbon and water"],
+      correctIndex: 0,
+      explanation: "When methane (CH4) burns in the presence of oxygen (O2), it undergoes complete combustion to form carbon dioxide (CO2) and water (H2O)."
+
+    },
+
+    //44
+    {
+        prompt: "Which process is used to refine petroleum?",
+        choices: ["Fractional distillation", "Electrolysis", "Crystallization", "Filtration"],
+        correctIndex: 0,
+        explanation: "Fractional distillation is used to refine petroleum, separating its components based on their boiling points."
+    },
+
+    //45
+    {
+        prompt: "Which process is used to refine petroleum?",
+        choices: ["Fractional distillation", "Electrolysis", "Crystallization", "Filtration"],
+        correctIndex: 0,
+        explanation: "Fractional distillation is used to refine petroleum, separating its components based on their boiling points."
+
+    },
+
+    //46
+    {
+        prompt: "Which alloy is used for making aircraft parts?",
+        choices: ["Brass", "Duralumin", "Bronze", "Steel"],
+        correctIndex: 1,
+        explanation: "Duralumin is an alloy of aluminum, copper, manganese, and magnesium, known for its high strength-to-weight ratio, making it suitable for aircraft parts."
+    },
+
+    //47
+    {
+        prompt: "Which element has the electronic configuration 2, 8, 6?",
+        choices: ["Oxygen", "Sulfur", "Chlorine", "Phosphorus"],
+        correctIndex: 1,
+        explanation: "Sulfur has the electronic configuration 2, 8, 6, indicating that it has 16 electrons distributed in its energy levels."
+    },
+
+    //48
+    {
+        prompt: "When a clean strip of magnesium ribbon is burnt in air, the ash formed is dissolved in water. What is the nature of this aqueous solution?",
+        choices: ["Acidic", "Basic", "Neutral", "Amphoteric"],
+        correctIndex: 1,
+        explanation: "When magnesium burns in air, it forms magnesium oxide (MgO), which is a basic oxide. When dissolved in water, it forms magnesium hydroxide (Mg(OH)2), resulting in a basic aqueous solution."
+
+    },
+
+    //49
+    {
+        prompt: "Which of the following gases can be used for the storage of a fresh sample of an oil for a long time?",
+        choices: ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+        correctIndex: 1,
+        explanation: "Nitrogen is an inert gas that can be used to displacing oxygen in the container, preventing the oxidation of the oil and extending its shelf life."
+
+    },
+
+    //50
+    {
+        prompt: "A student drops a few pieces of marble (CaCO3) into dilute hydrochloric acid contained in a test tube. The evolved gas is passed through freshly prepared lime water. What change is observed in lime water?",
+        choices: ["It turns milky", "It turns red", "It turns blue", "No change is observed"],
+        correctIndex: 0,    
+        explanation: "When marble (CaCO3) reacts with dilute hydrochloric acid (HCl), carbon dioxide (CO2) gas is evolved. When this gas is passed through lime water (Ca(OH)2), it reacts to form calcium carbonate (CaCO3), which turns the lime water milky."
+
+    },
+
+    //51
+    {
+        prompt: "An aqueous solution 'X' turns phenolphthalein solution pink. On the addition of an aqueous solution 'Y' to 'X', the pink colour disappears. Which of the following statements is true for solution 'Y'?",
+        choices: ["'Y' is an acid", "'Y' is a base", "'Y' is neutral", "'Y' is amphoteric"],
+        correctIndex: 0,
+        explanation: "Phenolphthalein turns pink in basic solutions. When solution 'Y' is added to 'X', the pink color disappears, indicating that 'Y' is an acid that neutralizes the base in 'X'."
+    },
+
+    //52
+    {
+        prompt: "Which one of the following will turn red litmus paper blue?",
+        choices: ["Vinegar", "Lemon juice", "Sodium hydroxide solution", "Carbon dioxide"],
+        correctIndex: 2,
+        explanation: "Sodium hydroxide (NaOH) is a strong base that will turn red litmus paper blue, indicating its basic nature."
+
+    },
+
+    //53
+    {
+        prompt: "Methyl orange is:",
+        choices: ["Pink in acidic solution and yellow in a basic solution", "Yellow in an acidic solution and pink in a basic solution", "Colorless in an acidic solution and pink in a basic solution", "Pink in both acidic and basic solutions"],
+        correctIndex: 0,
+        explanation: "Methyl orange is a pH indicator that is pink in acidic solutions (pH < 3.1) and yellow in basic solutions (pH > 4.4)."
+    },
+
+    //54
+    {
+        prompt: "Lime Water is:",
+        choices: ["CaO", "Ca(OH)2", "CaCO3", "CaSO4"],
+        correctIndex: 1,
+        explanation: "Lime water is a saturated solution of calcium hydroxide (Ca(OH)2) in water, which is used to test for the presence of carbon dioxide gas."
+
+    },
+
+    //55
+    {
+        prompt: "The nature of calcium phosphate in tooth enamel is:",
+        choices: ["Acidic", "Basic", "Neutral", "Amphoteric"],
+        correctIndex: 2,
+        explanation: "Calcium phosphate in tooth enamel is neutral in nature, as it does not exhibit acidic or basic properties under normal conditions."
+
+    },
+
+    //56
+    {
+        prompt: "Which of the following salts has no water of crystallization?",
+        choices: ["Blue vitriol", "Washing Soda", "Baking Soda", "Gypsum"],
+        correctIndex: 2,
+        explaination: "Its chemical formula is NaHCO₃ (sodium bicarbonate)",
+
+    },
+
+    //57
+    {
+        prompt: "The fuction of quick lime in soda lime mixture is to?",
+        choices: ["Absorb moisture present in soda lime", "Increase the efficiency of soda lime", "Increase the pH fo soda lime", "Take part in reaction with NaOH"],
+        correctIndex: 0,
+        explaination: "Sodium hydroxide (NaOH), the other key component of soda lime, is hygroscopic and easily absorbs water. Quick lime soaks up excess moisture so the mixture does not get wet, clump, or break down."
+
+    },
+
+    //58
+    {
+        prompt: "Which of the following does not form an acidic salt?",
+        choices: ["Phosphoric acid", "Carbonic acid", "Hydrochloric acid", "Sulphuric acid"],
+        correctIndex: 1,
+        explaination: "It does not form a salt whose pH is below 7 because it is a weak acid."
+    },
+
+    //59
+    {
+        prompt: "The isomeric pair is:",
+        choices: ["ethane and propane", "propane and butane", "ethane and ethane", "butane and 2-methylpropane"],
+        correctIndex: 3,
+        explaination: "Butane and 2-methylpropane are isomers because they share the exact same molecular formula (C₄H₁₀) but have different carbon-chain structures."
+
+    },
+
+    //60
+    {
+      prompt: "Which of the following is a noble gas?",
+      choices: ["Hydrogen", "Helium", "Nitrogen", "Oxygen"],
+      correctIndex: 1,
+      explaination: "Helium is a noble gas, which is chemically inert and doesn’t readily form compounds with other elements due to its stable electron configuration."
+
+    },
+
+    //61
+    {
+        prompt: "What is the common name of sodium hydroxide?",
+        choices: ["Vineger", "Ammonia", "Baking soda", "Caustic soda"],
+        correctectIndex: 3,
+        explaination: "Sodium hydroxide is commonly known as caustic soda. It is a strong alkaline substance used in many industrial processes, such as soap making and water treatment."
+    },
+
+    //62
+    {
+        prompt: "Which of the following is a property of acids?",
+        choices: ["They feel slippery", "They release hydrogen ions in water", "they turn litmus paper blue", "they taste bitter"],
+        correctIndex: 1,
+        explaination: "Acids release hydrogen ions (H+) when dissolved in water. This characteristic is what makes them acidic and gives them their typical properties, such as sour taste and the ability to turn litmus paper red."
+
+    },
+
+    //63
+    
 
 
 ]
