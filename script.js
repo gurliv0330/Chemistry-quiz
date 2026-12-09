@@ -884,9 +884,11 @@ const chemistryQuestions = [
 
 ]
 
+
 let questionIndex = 0;
 let score = 0;
 let wrongCount = 0;
+
 
 
 const startScreen = document.getElementById("start-screen");
@@ -899,17 +901,45 @@ const noteDisplay = document.getElementById("feedback");
 const nextButton = document.getElementById("next-btn");
 const scoreDisplay = document.getElementById("score-display");
 
+
+
+function getResultMessage(percentage) {
+    if (percentage < 50) {
+        return "SO YOU HAVEN'T BEEN STUDYING AGAIN???? I SEE HOW IT IS!!! GO LOCK IN AND LEARN THOSE REACTIONS AGAIN BEFORE I SLIME U OUT";
+    }
+    if (percentage < 60) {
+        return "YOU TRIED!! i think... get ur lazy ahh back there and work";
+    }
+    if (percentage < 70) {
+        return "yea okay not that bad but go study again. WE (yes we) will get 90+ in boards";
+    }
+    if (percentage < 80) {
+        return "right okay not the best, but not the worst";
+    }
+    if (percentage < 90) {
+        return "AYE OKAY UR WORKIGN HARD!!! GOOD JOB KIDDO!!!!";
+    }
+    if (percentage < 100) {
+        return "YAYAYAYAY IM PROUD OF U BETA!!!";
+    }
+    return "100%!!!!! HOLYYYY I CANT BELIEVE U DID IT!!!! IM SOO PROUD!!!";
+}
+
+
 startButton.addEventListener("click", () => {
     startScreen.classList.add("hidden");
     quizScreen.classList.remove("hidden");
     loadQuestion();
 });
 
+
 function resetQuestionView() {
     choiceContainer.innerHTML = "";
     noteDisplay.textContent = "";
     nextButton.disabled = true;
 }
+
+
 
 function loadQuestion() {
     resetQuestionView();
@@ -927,6 +957,8 @@ function loadQuestion() {
     choiceContainer.appendChild(optionBtn);
   });
 }
+
+
 
 function handleChoiceClick(selectedIndex, button) {
     const currentQuestion = chemistryQuestions[questionIndex];
@@ -953,6 +985,7 @@ function handleChoiceClick(selectedIndex, button) {
     nextButton.disabled = false;
 }
 
+
 nextButton.addEventListener("click", () => {
     questionIndex += 1;
     scoreDisplay.textContent = `Right: ${score} | Wrong: ${wrongCount}`;
@@ -960,13 +993,13 @@ nextButton.addEventListener("click", () => {
     if (questionIndex < chemistryQuestions.length) {
         loadQuestion();
     } else {
+        const percentage = Math.round((score / chemistryQuestions.length) * 100);
         questionCounter.textContent = "Quiz Completed!";
-        questionHeading.textContent = `Your final score is ${score} out of ${chemistryQuestions.length}.`;
+        questionHeading.textContent = `Score: ${percentage}% (Right: ${score} | Wrong: ${wrongCount})`;
         choiceContainer.innerHTML = "";
-        noteDisplay.textContent = "";
+        noteDisplay.textContent = getScoreTierMessage(percentage);
         nextButton.disabled = false;
-        nextButton.textContent = "Restart Quiz";    
+        nextButton.textContent = "Restart Quiz";
         nextButton.onclick = () => location.reload();
-
     }
 });
