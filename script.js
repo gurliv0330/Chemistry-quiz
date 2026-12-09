@@ -476,7 +476,7 @@ const chemistryQuestions = [
         prompt: "Which of the following salts has no water of crystallization?",
         choices: ["Blue vitriol", "Washing Soda", "Baking Soda", "Gypsum"],
         correctIndex: 2,
-        explaination: "Its chemical formula is NaHCO₃ (sodium bicarbonate)",
+        explanation: "Its chemical formula is NaHCO₃ (sodium bicarbonate)",
 
     },
 
@@ -485,7 +485,7 @@ const chemistryQuestions = [
         prompt: "The fuction of quick lime in soda lime mixture is to?",
         choices: ["Absorb moisture present in soda lime", "Increase the efficiency of soda lime", "Increase the pH fo soda lime", "Take part in reaction with NaOH"],
         correctIndex: 0,
-        explaination: "Sodium hydroxide (NaOH), the other key component of soda lime, is hygroscopic and easily absorbs water. Quick lime soaks up excess moisture so the mixture does not get wet, clump, or break down."
+        explanation: "Sodium hydroxide (NaOH), the other key component of soda lime, is hygroscopic and easily absorbs water. Quick lime soaks up excess moisture so the mixture does not get wet, clump, or break down."
 
     },
 
@@ -494,7 +494,7 @@ const chemistryQuestions = [
         prompt: "Which of the following does not form an acidic salt?",
         choices: ["Phosphoric acid", "Carbonic acid", "Hydrochloric acid", "Sulphuric acid"],
         correctIndex: 1,
-        explaination: "It does not form a salt whose pH is below 7 because it is a weak acid."
+        explanation: "It does not form a salt whose pH is below 7 because it is a weak acid."
     },
 
     //59
@@ -502,7 +502,7 @@ const chemistryQuestions = [
         prompt: "The isomeric pair is:",
         choices: ["ethane and propane", "propane and butane", "ethane and ethane", "butane and 2-methylpropane"],
         correctIndex: 3,
-        explaination: "Butane and 2-methylpropane are isomers because they share the exact same molecular formula (C₄H₁₀) but have different carbon-chain structures."
+        explanation: "Butane and 2-methylpropane are isomers because they share the exact same molecular formula (C₄H₁₀) but have different carbon-chain structures."
 
     },
 
@@ -511,7 +511,7 @@ const chemistryQuestions = [
       prompt: "Which of the following is a noble gas?",
       choices: ["Hydrogen", "Helium", "Nitrogen", "Oxygen"],
       correctIndex: 1,
-      explaination: "Helium is a noble gas, which is chemically inert and doesn’t readily form compounds with other elements due to its stable electron configuration."
+      explanation: "Helium is a noble gas, which is chemically inert and doesn’t readily form compounds with other elements due to its stable electron configuration."
 
     },
 
@@ -519,8 +519,8 @@ const chemistryQuestions = [
     {
         prompt: "What is the common name of sodium hydroxide?",
         choices: ["Vineger", "Ammonia", "Baking soda", "Caustic soda"],
-        correctectIndex: 3,
-        explaination: "Sodium hydroxide is commonly known as caustic soda. It is a strong alkaline substance used in many industrial processes, such as soap making and water treatment."
+        correctIndex: 3,
+        explanation: "Sodium hydroxide is commonly known as caustic soda. It is a strong alkaline substance used in many industrial processes, such as soap making and water treatment."
     },
 
     //62
@@ -528,7 +528,7 @@ const chemistryQuestions = [
         prompt: "Which of the following is a property of acids?",
         choices: ["They feel slippery", "They release hydrogen ions in water", "they turn litmus paper blue", "they taste bitter"],
         correctIndex: 1,
-        explaination: "Acids release hydrogen ions (H+) when dissolved in water. This characteristic is what makes them acidic and gives them their typical properties, such as sour taste and the ability to turn litmus paper red."
+        explanation: "Acids release hydrogen ions (H+) when dissolved in water. This characteristic is what makes them acidic and gives them their typical properties, such as sour taste and the ability to turn litmus paper red."
 
     },
 
@@ -537,7 +537,7 @@ const chemistryQuestions = [
         prompt: "What is the common name of calcium oxide?",
         choices: ["chalk", "slaked lime", "Quicklime", "marble"],
         correctIndex: 2,
-        explaination: "Calcium oxide is commonly known as quicklime. It is a white, caustic substance used in the production of cement and as a drying agent in various industrial processes."
+        explanation: "Calcium oxide is commonly known as quicklime. It is a white, caustic substance used in the production of cement and as a drying agent in various industrial processes."
     },
 
     //64
@@ -545,7 +545,7 @@ const chemistryQuestions = [
         prompt: "Which of the following is a property of metals?",
         choices: ["low melting points", "They are ductile and malleable", "They are poor conductors of heat", "they are non-lustrous"],
         correctIndex: 1,
-        explaination: "Metals are ductile (they can be drawn into wires) and malleable (they can be hammered or rolled into thin sheets). These properties are due to the arrangement of atoms that allow the metal to change shape without breaking."
+        explanation: "Metals are ductile (they can be drawn into wires) and malleable (they can be hammered or rolled into thin sheets). These properties are due to the arrangement of atoms that allow the metal to change shape without breaking."
 
     },
 
@@ -554,7 +554,7 @@ const chemistryQuestions = [
         prompt: "What is the chemical formula for hydrogen peroxide?",
         choices: ["H202", "H2O", "H02", "02H2"],
         correctIndex: 0,
-        explaination: " Hydrogen peroxide is represented by the chemical formula H2O2. It consists of two hydrogen atoms and two oxygen atoms, and is commonly used as a disinfectant and bleaching agent.",
+        explanation: " Hydrogen peroxide is represented by the chemical formula H2O2. It consists of two hydrogen atoms and two oxygen atoms, and is commonly used as a disinfectant and bleaching agent.",
 
     },
     
@@ -563,7 +563,7 @@ const chemistryQuestions = [
         prompt: "What is produced when a fuel burns in oxygen?",
         choices: ["Salt and water", "oxygen and nitrogen", "Hydrogen and carbon", "Water and carbon dioxide"],
         correctIndex: 3,
-        explaination: "When a fuel burns in oxygen, the products of combustion are typically water and carbon dioxide. This is a chemical reaction that releases energy, often in the form of heat and light."
+        explanation: "When a fuel burns in oxygen, the products of combustion are typically water and carbon dioxide. This is a chemical reaction that releases energy, often in the form of heat and light."
 
     },
 
@@ -572,7 +572,7 @@ const chemistryQuestions = [
         prompt: "WHich non-metal is used in the manufacture of fertilizers?",
         choices: ["Chlorine", "oxygen", "nitrogen", "sulfur"],
         correctIndex: 2,
-        explaination: "Nitrogen is a non-metal that is widely used in the production of fertilizers due to its essential role in plant growth. It is a key component of compounds like ammonium nitrate and urea."
+        explanation: "Nitrogen is a non-metal that is widely used in the production of fertilizers due to its essential role in plant growth. It is a key component of compounds like ammonium nitrate and urea."
 
     },
 
@@ -582,7 +582,7 @@ const chemistryQuestions = [
         prompt: "What does the litmus test determine?",
         choices: ["The temperature of a substance", "Whether a substance is acidic or basic", "the pH of a substance", "the solubility of a substance"],
         correctIndex: 1,
-        explaination: "The litmus test is used to determine whether a substance is acidic or basic. Red litmus paper turns blue in a basic solution, and blue litmus paper turns red in an acidic solution."
+        explanation: "The litmus test is used to determine whether a substance is acidic or basic. Red litmus paper turns blue in a basic solution, and blue litmus paper turns red in an acidic solution."
 
     },
 
@@ -591,7 +591,7 @@ const chemistryQuestions = [
         prompt: "Which of these is a saturated hydrocarbon?",
         choices: ["Methane", "ethene", "Propene", "ethyne"],
         correctIndex: 0,
-        explaination: "Methane is a saturated hydrocarbon, meaning all the carbon atoms are connected by single bonds. This makes it less reactive than unsaturated hydrocarbons, like ethene and ethyne."
+        explanation: "Methane is a saturated hydrocarbon, meaning all the carbon atoms are connected by single bonds. This makes it less reactive than unsaturated hydrocarbons, like ethene and ethyne."
 
     },
 
@@ -600,7 +600,7 @@ const chemistryQuestions = [
         prompt: "What is the functional group of alcohols?",
         choices: ["-COOH", "-OH", "-CHO", "-NH2"],
         correctIndex: 1,
-        explaination: "Alcohols contain the hydroxyl group (-OH) as their functional group. This group makes alcohols soluble in water and gives them their characteristic properties."
+        explanation: "Alcohols contain the hydroxyl group (-OH) as their functional group. This group makes alcohols soluble in water and gives them their characteristic properties."
 
     },
 
@@ -610,7 +610,7 @@ const chemistryQuestions = [
         prompt: "Which of the following is a property of graphite?",
         choices: ["It does not conduct electricity", "It is a good conductor of electricity", "It is hard and brittle", "It is a good insulator"],
         correctIndex: 1,
-        explaination: "Graphite is an excellent conductor of electricity because it has free electrons that can move between layers of carbon atoms. This makes it useful in applications like pencils and electrical conductors."
+        explanation: "Graphite is an excellent conductor of electricity because it has free electrons that can move between layers of carbon atoms. This makes it useful in applications like pencils and electrical conductors."
 
     },
 
@@ -619,7 +619,7 @@ const chemistryQuestions = [
         prompt: "Which of the following is a property of carbon monoxide?",
         choices: ["It is used as a refrigerant", "it supports combustion", "It is highly flammable", "it is a colorless, odorless, and poisonous"],
         correctIndex: 3, 
-        explaination: "Carbon monoxide is a colorless, odorless, and poisonous gas that is formed during the incomplete combustion of carbon-containing materials. It can be deadly when inhaled in large amounts."
+        explanation: "Carbon monoxide is a colorless, odorless, and poisonous gas that is formed during the incomplete combustion of carbon-containing materials. It can be deadly when inhaled in large amounts."
 
     },
 
@@ -628,7 +628,7 @@ const chemistryQuestions = [
         prompt: "Which gas is produced when vineger reacts with baking soda?",
         choices: ["Carbon dioxide", "oxygen", "nitrogen", "hydrogen"],
         correctIndex: 0,
-        explaination: "When vinegar (acetic acid) reacts with baking soda (sodium bicarbonate), carbon dioxide gas is produced. This reaction is commonly used in science experiments and as a cleaning agent."
+        explanation: "When vinegar (acetic acid) reacts with baking soda (sodium bicarbonate), carbon dioxide gas is produced. This reaction is commonly used in science experiments and as a cleaning agent."
 
     },
 
@@ -638,7 +638,7 @@ const chemistryQuestions = [
         prompt: "Which of the following is an allotrope of carbon?",
         choices: ["Water", "Diamond", "Methane", "Carbon dioxide"],
         correctIndex: 1,
-        explaination: "Diamond is an allotrope of carbon, where carbon atoms are arranged in a crystal lattice structure, making it the hardest natural substance. Other allotropes of carbon include graphite and graphene."
+        explanation: "Diamond is an allotrope of carbon, where carbon atoms are arranged in a crystal lattice structure, making it the hardest natural substance. Other allotropes of carbon include graphite and graphene."
 
     },
 
@@ -647,7 +647,7 @@ const chemistryQuestions = [
         prompt: "What is the type of reaction when a substance breaks down into two or more simpler substances?",
         choices: ["Redox reaction", "Decomposition reaction", "Displacement reaction", "Combination reaction"],
         correctIndex: 1, 
-        explaination: "A decomposition reaction involves the breakdown of a compound into two or more simpler substances, often requiring heat or light to occur. An example is the breakdown of calcium carbonate into calcium oxide and carbon dioxide."
+        explanation: "A decomposition reaction involves the breakdown of a compound into two or more simpler substances, often requiring heat or light to occur. An example is the breakdown of calcium carbonate into calcium oxide and carbon dioxide."
 
     },
 
@@ -657,7 +657,7 @@ const chemistryQuestions = [
         prompt: "Which of the following is a base that is used in cleaning products?",
         choices: ["Sodium biocarbonate", "Hydrochloric acid", "Sodium Hydroxide", "Citric acid"],
         correctIndex: 2,
-        explaination: "Sodium hydroxide (NaOH), also known as caustic soda, is commonly used in cleaning products due to it's ability to break down grease and other contaminents."
+        explanation: "Sodium hydroxide (NaOH), also known as caustic soda, is commonly used in cleaning products due to it's ability to break down grease and other contaminents."
 
     },
 
@@ -667,7 +667,7 @@ const chemistryQuestions = [
         prompt: "Which of the folowing metals reacts with water to produce hydrogen gas?",
         choices: ["gold", "Zinc", "Iron", "Sodium"],
         correctIndex: 3,
-        explaination: "Sodium reacts vigorously with water to produce hydrogen gas and sodium hydroxide, which is a characteristic reaction of alkali metals."
+        explanation: "Sodium reacts vigorously with water to produce hydrogen gas and sodium hydroxide, which is a characteristic reaction of alkali metals."
 
     },
 
@@ -677,7 +677,7 @@ const chemistryQuestions = [
        prompt: "What is the role of a catalyst in a chemical reaction?", 
        choices: ["it speeds up the reaction without being consumed", "It increases activation energy", "it is consumed in the reaction", "It slows down the reaction"],
        correctIndex: 0, 
-       explaination: " A catalyst speeds up the rate of a chemical reaction by lowering the activation energy, without being consumed in the process. Catalysts are vital in industrial processes, such as in the production of fertilizers."
+       explanation: " A catalyst speeds up the rate of a chemical reaction by lowering the activation energy, without being consumed in the process. Catalysts are vital in industrial processes, such as in the production of fertilizers."
 
     },
 
@@ -686,7 +686,7 @@ const chemistryQuestions = [
         prompt: "Which of the following is a redox reaction?",
         choices: ["CuSO4 + Zn -> ZnSO4 + Cu", "NaOH + HCl -> NaCl + H2O", "CaCO3 -> CaO + CO2", "2Na + Cl2 -> 2N"],
         correctIndex: 0,
-        explaination: "In the reaction CuSO4 + Zn -> ZnSO4 + Cu, zinc is oxidized (loses electrons), and copper is reduced (gains electrons). This is a redox reaction, where oxidation and reduction occur simultaneously."
+        explanation: "In the reaction CuSO4 + Zn -> ZnSO4 + Cu, zinc is oxidized (loses electrons), and copper is reduced (gains electrons). This is a redox reaction, where oxidation and reduction occur simultaneously."
 
     },
 
@@ -695,7 +695,7 @@ const chemistryQuestions = [
         prompt: "Which  metal is most commonly used for coating other metals to prevent corrosion?",
         choices: ["copper", "tin", "Aluminum", "Zinc"],
         correctIndex: 3,
-        explaination: "Zinc is commonly used to coat metals like iron through a process called galvanization, which helps prevent rust and corrosion. Zinc forms a protective layer that shields the iron from the elements."
+        explanation: "Zinc is commonly used to coat metals like iron through a process called galvanization, which helps prevent rust and corrosion. Zinc forms a protective layer that shields the iron from the elements."
 
     },
 
@@ -704,7 +704,7 @@ const chemistryQuestions = [
         prompt: "Which of the following is not a property of non-metals?",
         choices: ["They are poor conductors of heat and electrecity", "They form basic oxides", "They are brittle", "They have low melting points"],
         correctIndex: 0,
-        explaination: "Non-metals typically form acidic oxides, not basic ones. For example, carbon dioxide is an acidic oxide, whereas metals like sodium form basic oxides."
+        explanation: "Non-metals typically form acidic oxides, not basic ones. For example, carbon dioxide is an acidic oxide, whereas metals like sodium form basic oxides."
 
     },
 
@@ -714,7 +714,7 @@ const chemistryQuestions = [
         prompt: "What is the pH of lemon juice?",
         choices: ["7", "3", "14", "10"],
         correctIndex: 1, 
-        explaination: "Non-metals typically form acidic oxides, not basic ones. For example, carbon dioxide is an acidic oxide, whereas metals like sodium form basic oxides."
+        explanation: "Non-metals typically form acidic oxides, not basic ones. For example, carbon dioxide is an acidic oxide, whereas metals like sodium form basic oxides."
 
     },
 
@@ -723,7 +723,7 @@ const chemistryQuestions = [
         prompt: "Which of the following is a characteristic of alkynes?",
         choices: ["They are saturated hydrocarbons", "They contain a triple bond between carbon atoms", "They contain a signle bond between carbon atoms", "they contain double bonds between carbon atoms"],
         correctIndex: 1,
-        explaination: "Alkynes are hydrocarbons that contain at least one triple bond between carbon atoms. This makes them unsaturated, as they have fewer hydrogen atoms than alkanes (which contain only single bonds)."
+        explanation: "Alkynes are hydrocarbons that contain at least one triple bond between carbon atoms. This makes them unsaturated, as they have fewer hydrogen atoms than alkanes (which contain only single bonds)."
 
     },
 
@@ -732,7 +732,7 @@ const chemistryQuestions = [
         prompt: "Which non-metal is essential for respiration?", 
         choices: ["Nitrogen", "Carbon Dioxide", "Hydrogen", "Oxygen"],
         correctIndex: 0,
-        explaination: "Oxygen is essential for respiration as it is required by cells to produce energy. During respiration, oxygen is used to break down glucose, releasing energy that cells need to function."
+        explanation: "Oxygen is essential for respiration as it is required by cells to produce energy. During respiration, oxygen is used to break down glucose, releasing energy that cells need to function."
 
     },
 
@@ -741,7 +741,7 @@ const chemistryQuestions = [
         prompt: " In the reaction between zinc and hydrochloric acid, what is the gas released?",
         choices: ["Chlorine", "Nitrogen", "Hydrogen", "Oxygen"],
         correctIndex: 2,
-        explaination: "When zinc reacts with hydrochloric acid, hydrogen gas is released as a product. This is a typical reaction of metals with acids, where hydrogen gas is produced."
+        explanation: "When zinc reacts with hydrochloric acid, hydrogen gas is released as a product. This is a typical reaction of metals with acids, where hydrogen gas is produced."
 
     },
 
@@ -750,7 +750,7 @@ const chemistryQuestions = [
         prompt: "Which of the following is true about carbon dioxide?",
         choices: ["It is essential for photosynthesis", "It supports combustion", "It is a flammable gas","It is a colorless, odrless, and highly reactive gas"],
         correctIndex: 0,
-        explaination: "Carbon dioxide is essential for photosynthesis in plants. During this process, plants use carbon dioxide, water, and sunlight to produce glucose and oxygen."
+        explanation: "Carbon dioxide is essential for photosynthesis in plants. During this process, plants use carbon dioxide, water, and sunlight to produce glucose and oxygen."
 
     },
 
@@ -759,7 +759,7 @@ const chemistryQuestions = [
         prompt: "Which of the following acids is commonly found in vinegar?",
         choices: ["Nitric acid", "Hydrochloric acid", "Acetic acid", "sulhphuric acid"], 
         correctIndex: 2, 
-        explaination: "Acetic acid is the main acid found in vinegar. It gives vinegar its characteristic sour taste and is widely used in cooking and as a preservative."
+        explanation: "Acetic acid is the main acid found in vinegar. It gives vinegar its characteristic sour taste and is widely used in cooking and as a preservative."
 
     },
 
@@ -768,7 +768,7 @@ const chemistryQuestions = [
         prompt: "Which of the following  metals is liquid at room temperature?",
         choices: ["Methane", "Ethene", "Propane", "Butane"],
         correctIndex: 1,
-        explaination: " Ethene is an unsaturated hydrocarbon because it contains a double bond between two carbon atoms. Unsaturated hydrocarbons have fewer hydrogen atoms than saturated ones."
+        explanation: " Ethene is an unsaturated hydrocarbon because it contains a double bond between two carbon atoms. Unsaturated hydrocarbons have fewer hydrogen atoms than saturated ones."
 
     },
 
@@ -777,7 +777,7 @@ const chemistryQuestions = [
         prompt: "The chemical formula of lead sulphate is:",
         choices: ["Pb2SO4", "Pb(SO4)2", "PbSO4", "Pb2(SO4)3"],
         correctIndex: 2,
-        explaination: "Lead(II) sulfate (PbSO₄) is a heavy, white crystalline solid that is poorly soluble in water and occurs naturally as the mineral anglesite. It is best known for forming on the plates of lead-acid batteries as they discharge."
+        explanation: "Lead(II) sulfate (PbSO₄) is a heavy, white crystalline solid that is poorly soluble in water and occurs naturally as the mineral anglesite. It is best known for forming on the plates of lead-acid batteries as they discharge."
 
     },
 
@@ -786,7 +786,7 @@ const chemistryQuestions = [
         prompt: "Chemically rust is:",
         choices: ["hydrated ferrous oxide", "only ferric oxide", "hydrated ferric oxide", "none of these"], 
         correctIndex: 2,
-        explaination: "It forms when iron reacts with oxygen and moisture (water), creating a reddish-brown, flaky coating. Because the amount of water bound to the iron oxide varies, x or n stands for a variable number of water molecules. Rusting also commonly involves related iron(III) oxide-hydroxides like FeO(OH)."
+        explanation: "It forms when iron reacts with oxygen and moisture (water), creating a reddish-brown, flaky coating. Because the amount of water bound to the iron oxide varies, x or n stands for a variable number of water molecules. Rusting also commonly involves related iron(III) oxide-hydroxides like FeO(OH)."
 
     },
 
@@ -795,7 +795,7 @@ const chemistryQuestions = [
         prompt: "Which of the following gases can be used for storage of frsh sample of an oil for a long time?",
         choices: ["Carbon dioxide or oxygen", "Nitrogen or helium", "Helium or oxygen", "nitrogen or oxygen"],
         correctIndex: 1,
-        explaination: "They prevent rancidity"
+        explanation: "They prevent rancidity"
 
     },
 
@@ -804,7 +804,7 @@ const chemistryQuestions = [
         prompt: "In the decomposition of lead (II) nitrate to give lead (II) oxide, nitrogen dioxide and oxygen gas, the coefficient of nitrogen dioxide (in the balanced equation) is",
         choices: ["1", "2", "3", "4"],
         correctIndex: 3,
-        explaination: "2Pb(NO3)2 (s) -> 2PbO (s) + 4NO2 (g) + O2 (g)"
+        explanation: "2Pb(NO3)2 (s) -> 2PbO (s) + 4NO2 (g) + O2 (g)"
     },
 
     //93
@@ -812,7 +812,7 @@ const chemistryQuestions = [
         prompt: " Fatty foods become rancid due to the process of",
         choices: ["oxidation", "corrosion", "reduction", "hydrogenation"],
         correctIndex: 0,
-        explaination: "When fats and oils react with oxygen in the air (often sped up by heat, light, or moisture), they break down and develop an unpleasant smell and taste. This process called rancidity or rancidification."
+        explanation: "When fats and oils react with oxygen in the air (often sped up by heat, light, or moisture), they break down and develop an unpleasant smell and taste. This process called rancidity or rancidification."
 
     },
 
@@ -821,7 +821,7 @@ const chemistryQuestions = [
         prompt: "We store silver chloride in a dark coloured bottle because it is",
         choices: ["a white solid", "undergoes redox reaction", "to avoid action by sunlight", "none of the above"],
         correctIndex: 2,
-        explaination: "When silver chloride (AgCl) is exposed to sunlight, it absorbs light energy and breaks down into grey silver metal and chlorine gas"
+        explanation: "When silver chloride (AgCl) is exposed to sunlight, it absorbs light energy and breaks down into grey silver metal and chlorine gas"
 
     },
 
@@ -830,7 +830,7 @@ const chemistryQuestions = [
         prompt: " When crystals of lead nitrate are heated strongly in a dry test tube",
         choices: ["crystals immediately melt", "a brown residue is left", "white fumes appear in the tube", "a yellow residue"],
         correctIndex: 3,
-        explaination: "When crystals of lead nitrate are heated strongly in a dry test tube, they undergo thermal decomposition, leaving a yellow residue of lead(II) oxide and giving off reddish-brown fumes of nitrogen dioxide along with colourless oxygen gas."
+        explanation: "When crystals of lead nitrate are heated strongly in a dry test tube, they undergo thermal decomposition, leaving a yellow residue of lead(II) oxide and giving off reddish-brown fumes of nitrogen dioxide along with colourless oxygen gas."
 
     }, 
 
@@ -839,7 +839,7 @@ const chemistryQuestions = [
         prompt: "Dilute hydrochloric acid is added to granulated zinc taken in a test tube. The following observations are recorded. Point out the correct observation.",
         choices: ["The surface of metal becomes shining", "THe reaction mixture turns milky", "Odour of a pungent smelling gas is recorded", "A colorless and odourless gas is evolved."],
         correctIndex: 3, 
-        explaination: "When dilute hydrochloric acid is added to granulated zinc in a test tube, a colourless and odourless gas (hydrogen) evolves with bubbles"
+        explanation: "When dilute hydrochloric acid is added to granulated zinc in a test tube, a colourless and odourless gas (hydrogen) evolves with bubbles"
 
     },
 
@@ -848,7 +848,7 @@ const chemistryQuestions = [
         prompt: " When carbon dioxide is passed through lime water,",
         choices: ["calcium hydroxide is formed", "white precipitate of CaO is formed", "lime water turns milky", "color of lime water disappears"],
         correctIndex: 2,
-        explaination: "When carbon dioxide is passed through lime water, the solution turns milky due to the formation of insoluble calcium carbonate.",
+        explanation: "When carbon dioxide is passed through lime water, the solution turns milky due to the formation of insoluble calcium carbonate.",
 
     },
 
@@ -858,7 +858,7 @@ const chemistryQuestions = [
         prompt: "Racidity can be prevented by:",
         choices: ["adding antioxidants", "storing food away from light", "keeping food in refrigerator", "all of these"],
         correctIndex: 3,
-        explaination: "Rancidity can be prevented by slowing down or stopping the oxidation of fats and oils."
+        explanation: "Rancidity can be prevented by slowing down or stopping the oxidation of fats and oils."
 
     },
 
@@ -867,7 +867,7 @@ const chemistryQuestions = [
         prompt: " The reaction in which two compound exchange their ions to form two new compounds is called",
         choices: ["displacement reaction", "combination reaction", "double displacement reaction", "redox reaction"],
         correctIndex: 2,
-        explaination: "A reaction in which two compounds exchange their ions to form two new compounds is called a double displacement reaction"
+        explanation: "A reaction in which two compounds exchange their ions to form two new compounds is called a double displacement reaction"
 
     },
 
@@ -876,7 +876,7 @@ const chemistryQuestions = [
         prompt: "An element X on exposure to moist air turns reddish-brown and a new compound Y is formed. The substance X and Y are",
         choices: ["X = Fe, Y = Fe2o3", "X = Ag, Y = Ag2S", "X = Cu, Y = CuO", "X = Al, Y = Al2O3"],
         correctIndex: 0, 
-        explaination: "• Corrosion (Rusting): When iron is exposed to moist air (oxygen and water vapor) for a prolonged period, it undergoes oxidation to form a reddish-brown flaky coating called rust."
+        explanation: "• Corrosion (Rusting): When iron is exposed to moist air (oxygen and water vapor) for a prolonged period, it undergoes oxidation to form a reddish-brown flaky coating called rust."
 
     },
     
@@ -997,7 +997,7 @@ nextButton.addEventListener("click", () => {
         questionCounter.textContent = "Quiz Completed!";
         questionHeading.textContent = `Score: ${percentage}% (Right: ${score} | Wrong: ${wrongCount})`;
         choiceContainer.innerHTML = "";
-        noteDisplay.textContent = getScoreTierMessage(percentage);
+        noteDisplay.textContent = getResultMessage(percentage);
         nextButton.disabled = false;
         nextButton.textContent = "Restart Quiz";
         nextButton.onclick = () => location.reload();
